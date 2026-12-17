@@ -12,9 +12,9 @@
     <xsd:annotation>
       <xsd:appinfo>
         <od:index index-name="PrimaryKey" index-key="EMo_Code " primary="yes" unique="yes" clustered="no" order="asc"></od:index>
-        <od:tableProperty name="Orientation" type="2" value="0"></od:tableProperty>
-        <od:tableProperty name="OrderByOn" type="1" value="0"></od:tableProperty>
         <od:tableProperty name="DefaultView" type="2" value="2"></od:tableProperty>
+        <od:tableProperty name="OrderByOn" type="1" value="0"></od:tableProperty>
+        <od:tableProperty name="Orientation" type="2" value="0"></od:tableProperty>
       </xsd:appinfo>
     </xsd:annotation>
     <xsd:complexType>
@@ -22,13 +22,13 @@
         <xsd:element name="EMo_Code" minOccurs="1" od:jetType="integer" od:sqlSType="smallint" od:nonNullable="yes" type="xsd:short">
           <xsd:annotation>
             <xsd:appinfo>
-              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnWidth" type="3" value="-1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
               <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnWidth" type="3" value="-1"></od:fieldProperty>
               <od:fieldProperty name="DecimalPlaces" type="2" value="255"></od:fieldProperty>
-              <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
               <od:fieldProperty name="Description" type="10" value="Encaissement Mode Code"></od:fieldProperty>
+              <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
+              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
             </xsd:appinfo>
           </xsd:annotation>
         </xsd:element>
@@ -36,15 +36,15 @@
           <xsd:annotation>
             <xsd:appinfo>
               <od:fieldProperty name="AllowZeroLength" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnWidth" type="3" value="-1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
               <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnWidth" type="3" value="-1"></od:fieldProperty>
+              <od:fieldProperty name="Description" type="10" value="Encaissement Mode Libelle"></od:fieldProperty>
               <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
               <od:fieldProperty name="IMEMode" type="2" value="0"></od:fieldProperty>
               <od:fieldProperty name="IMESentenceMode" type="2" value="3"></od:fieldProperty>
+              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
               <od:fieldProperty name="UnicodeCompression" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="Description" type="10" value="Encaissement Mode Libelle"></od:fieldProperty>
             </xsd:appinfo>
           </xsd:annotation>
           <xsd:simpleType>

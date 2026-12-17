@@ -17,9 +17,9 @@
         <od:index index-name="CODE_GESTIONMOTIF_IMPAYE" index-key="MI_Code_Gestion " primary="no" unique="no" clustered="no" order="asc"></od:index>
         <od:index index-name="MOTIF_IMPAYE_GRILLEMOTIF_IMPAYE" index-key="MI_Grille " primary="no" unique="no" clustered="no" order="asc"></od:index>
         <od:index index-name="PrimaryKey" index-key="MI_Grille MI_Code MI_Code_Gestion " primary="yes" unique="yes" clustered="no" order="asc asc asc"></od:index>
-        <od:tableProperty name="Orientation" type="2" value="0"></od:tableProperty>
-        <od:tableProperty name="OrderByOn" type="1" value="0"></od:tableProperty>
         <od:tableProperty name="DefaultView" type="2" value="2"></od:tableProperty>
+        <od:tableProperty name="OrderByOn" type="1" value="0"></od:tableProperty>
+        <od:tableProperty name="Orientation" type="2" value="0"></od:tableProperty>
       </xsd:appinfo>
     </xsd:annotation>
     <xsd:complexType>
@@ -28,15 +28,15 @@
           <xsd:annotation>
             <xsd:appinfo>
               <od:fieldProperty name="AllowZeroLength" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnWidth" type="3" value="3165"></od:fieldProperty>
-              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
               <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnWidth" type="3" value="3165"></od:fieldProperty>
+              <od:fieldProperty name="Description" type="10" value="Motif Impaye Grille Code"></od:fieldProperty>
               <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
               <od:fieldProperty name="IMEMode" type="2" value="0"></od:fieldProperty>
               <od:fieldProperty name="IMESentenceMode" type="2" value="3"></od:fieldProperty>
+              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
               <od:fieldProperty name="UnicodeCompression" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Description" type="10" value="Motif Impaye Grille Code"></od:fieldProperty>
             </xsd:appinfo>
           </xsd:annotation>
           <xsd:simpleType>
@@ -49,15 +49,15 @@
           <xsd:annotation>
             <xsd:appinfo>
               <od:fieldProperty name="AllowZeroLength" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnWidth" type="3" value="2055"></od:fieldProperty>
-              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
               <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnWidth" type="3" value="2055"></od:fieldProperty>
+              <od:fieldProperty name="Description" type="10" value="Motif Impaye Code"></od:fieldProperty>
               <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
               <od:fieldProperty name="IMEMode" type="2" value="0"></od:fieldProperty>
               <od:fieldProperty name="IMESentenceMode" type="2" value="3"></od:fieldProperty>
+              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
               <od:fieldProperty name="UnicodeCompression" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Description" type="10" value="Motif Impaye Code"></od:fieldProperty>
             </xsd:appinfo>
           </xsd:annotation>
           <xsd:simpleType>
@@ -69,15 +69,15 @@
         <xsd:element name="MI_Code_Gestion" minOccurs="1" od:jetType="text" od:sqlSType="nvarchar" od:nonNullable="yes">
           <xsd:annotation>
             <xsd:appinfo>
-              <od:fieldProperty name="ColumnWidth" type="3" value="2580"></od:fieldProperty>
-              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
-              <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Description" type="10" value="Motif Impaye Code Gestion"></od:fieldProperty>
-              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
               <od:fieldProperty name="AllowZeroLength" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnWidth" type="3" value="2580"></od:fieldProperty>
+              <od:fieldProperty name="Description" type="10" value="Motif Impaye Code Gestion"></od:fieldProperty>
               <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
               <od:fieldProperty name="IMEMode" type="2" value="0"></od:fieldProperty>
               <od:fieldProperty name="IMESentenceMode" type="2" value="3"></od:fieldProperty>
+              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
               <od:fieldProperty name="UnicodeCompression" type="1" value="0"></od:fieldProperty>
             </xsd:appinfo>
           </xsd:annotation>
@@ -91,15 +91,15 @@
           <xsd:annotation>
             <xsd:appinfo>
               <od:fieldProperty name="AllowZeroLength" type="1" value="0"></od:fieldProperty>
-              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="ColumnWidth" type="3" value="2520"></od:fieldProperty>
-              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
               <od:fieldProperty name="ColumnHidden" type="1" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnOrder" type="3" value="0"></od:fieldProperty>
+              <od:fieldProperty name="ColumnWidth" type="3" value="2520"></od:fieldProperty>
+              <od:fieldProperty name="Description" type="10" value="Motif Impaye Libelle"></od:fieldProperty>
               <od:fieldProperty name="DisplayControl" type="3" value="109"></od:fieldProperty>
               <od:fieldProperty name="IMEMode" type="2" value="0"></od:fieldProperty>
               <od:fieldProperty name="IMESentenceMode" type="2" value="3"></od:fieldProperty>
+              <od:fieldProperty name="Required" type="1" value="1"></od:fieldProperty>
               <od:fieldProperty name="UnicodeCompression" type="1" value="1"></od:fieldProperty>
-              <od:fieldProperty name="Description" type="10" value="Motif Impaye Libelle"></od:fieldProperty>
             </xsd:appinfo>
           </xsd:annotation>
           <xsd:simpleType>
